@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>我的網站</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <nav>
+      <div class="logo">MySite</div>
+      <ul class="nav-links">
+        <li><a href="#home">首頁</a></li>
+        <li><a href="#about">關於</a></li>
+        <li><a href="#services">服務</a></li>
+        <li><a href="#contact">聯絡</a></li>
+      </ul>
+      <button class="hamburger" aria-label="選單">☰</button>
+    </nav>
+  </header>
+
+  <main>
+    <section id="home" class="hero">
+      <h1>歡迎來到我的網站</h1>
+      <p>這是一個由 opencode AI 編碼代理建立的靜態網站。</p>
+      <a href="#about" class="btn">了解更多</a>
+    </section>
+
+    <section id="about" class="about">
+      <h2>關於我們</h2>
+      <p>我們致力於提供高品質的服務與產品，幫助客戶實現數位轉型。</p>
+    </section>
+
+    <section id="services" class="services">
+      <h2>我們的服務</h2>
+      <div class="cards">
+        <div class="card">
+          <h3>網頁設計</h3>
+          <p>現代化、響應式網頁設計。</p>
+        </div>
+        <div class="card">
+          <h3>應用開發</h3>
+          <p>全端應用程式開發。</p>
+        </div>
+        <div class="card">
+          <h3>AI 整合</h3>
+          <p>AI 技術導入與顧問服務。</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="contact">
+      <h2>聯絡我們</h2>
+      <form id="contactForm">
+        <input type="text" placeholder="您的姓名" required>
+        <input type="email" placeholder="您的 Email" required>
+        <textarea placeholder="訊息內容" rows="5" required></textarea>
+        <button type="submit" class="btn">送出</button>
+      </form>
+      <p id="formMessage" class="hidden">感謝您的訊息，我們會盡快回覆！</p>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 MySite. Built with opencode.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
